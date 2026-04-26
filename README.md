@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Reason Zitha 👋
 
-<!--
-**Reason-Zitha/Reason-Zitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma in Computer Science Student  
+💻 Passionate Software Developer in training
 
-Here are some ideas to get you started:
+## 🚀 Currently Learning
+- Java (Core + Advanced)
+- Java EE / Jakarta EE
+- Servlets
+- JSP (if included in your course)
+- MVC Architecture
+- JPA & JPQL
+- SQL (Database Design & Queries)
+- HTML, CSS (Web Development Basics)
+- Kotlin (in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Skills & Concepts
+- Object-Oriented Programming (OOP)
+- Web Development (Frontend + Backend basics)
+- Database Management Systems
+- Software Architecture (MVC pattern)
+
+## 📌 Goals
+- Become a Full Stack Java Developer
+- Build real-world web applications
+- Improve backend development skills using Spring Boot (next step)
+
+## 📫 Contact
+reasoneliaszitha@gmail.com | https://www.linkedin.com/in/reason-elias-zitha-613707326/
