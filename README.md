@@ -5,9 +5,9 @@
 
 ## 🚀 Currently Learning
 - Java (Core + Advanced)
-- Java EE / Jakarta EE
+- Java EE
 - Servlets
-- JSP (if included in your course)
+- JSP 
 - MVC Architecture
 - JPA & JPQL
 - SQL (Database Design & Queries)
@@ -21,7 +21,7 @@
 - Software Architecture (MVC pattern)
 
 ## 📌 Goals
-- Become a Full Stack Java Developer
+- Become a Full Stack Java Developer / Software developer
 - Build real-world web applications
 - Improve backend development skills using Spring Boot (next step)
 
